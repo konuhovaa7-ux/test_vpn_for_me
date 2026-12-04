@@ -1,2 +1,1 @@
-trojan://fBj_nEmjy8qYNvzzb2LGwY7yyCUjmYdQ@95.85.229.250:2084?type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#4FreeIran-795fa4b273 | 99ms
-trojan://9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy@153.52.153.2:2084?mode=gun&security=reality&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&fp=chrome&type=grpc&serviceName=grpc-health-check&sni=login.vk.com&sid=58c5b3ee013bdc8f#🇸🇪 SE | 153.52.153.2 | 106ms
+trojan://p_UQUoPBJrWFWpqZNVTZA7caokULoRbM@177.3.250.255:2084?type=grpc&security=reality&serviceName=grpc-health-check&sni=login.vk.com&fp=chrome&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f#4Nika-9d3e1c5167 | 170ms
