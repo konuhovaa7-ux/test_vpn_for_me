@@ -1,1 +1,2 @@
-trojan://p_UQUoPBJrWFWpqZNVTZA7caokULoRbM@177.3.250.255:2084?type=grpc&security=reality&serviceName=grpc-health-check&sni=login.vk.com&fp=chrome&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f#4Nika-9d3e1c5167 | 170ms
+trojan://8-4PoYAVxzem44dyykxxWRByCwSnBD6o@31.59.216.196:2084?type=grpc&security=reality&serviceName=grpc-health-check&sni=login.vk.com&fp=chrome&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f#%F0%9F%87%A9%F0%9F%87%AA%20Germany%200416 | 97ms
+trojan://p_UQUoPBJrWFWpqZNVTZA7caokULoRbM@177.3.250.255:2084?type=grpc&security=reality&serviceName=grpc-health-check&sni=login.vk.com&fp=chrome&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20036 | 115ms
