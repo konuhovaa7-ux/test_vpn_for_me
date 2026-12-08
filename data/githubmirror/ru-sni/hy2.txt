@@ -1,3 +1,2 @@
-hy2://rwVO2tnpoCt2wi77kOxpQdMa%2Fnr%2F3%2Fqy@64.83.0.161:443?insecure=1&sni=www.bing.com#4Jadi-85e83fbbd4 | 32ms
-hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 161ms
-hy2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?insecure=1&sni=www.cloudflare.com#4Mohsen-818b6739cf | 263ms
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 138ms
+hy2://rwVO2tnpoCt2wi77kOxpQdMa%2Fnr%2F3%2Fqy@64.83.0.161:443?insecure=1&sni=www.bing.com#4Jadi-85e83fbbd4 | 187ms
