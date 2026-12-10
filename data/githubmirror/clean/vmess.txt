@@ -1,12 +1,15 @@
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@169.197.142.22:18000?encryption=auto&security=none&type=tcp#US 🇺🇸 | @Raydikalx | B22504 | 18ms
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@66.163.125.149:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%90%A6100@oneclickvpnkeys | 52ms
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@38.110.1.246:18000?encryption=auto&security=none&type=tcp#US 🇺🇸 | @Raydikalx | 3E754B | 60ms
-vmess://a25cbf11-2908-4a1b-a3a8-9a571777dca3@57.129.132.223:80?encryption=auto&amp;path=%2Fvmess%2F&amp;security=none&amp;type=ws#%F0%9F%9A%B93@oneclickvpnkeys | 138ms
-vmess://014f8bf6-9221-4f99-838f-4c16ca90334f@91.107.169.224:80?encryption=auto&amp;host=google.whatsapp.snapp.torob.basalam.dns-look.space.&amp;path=%2F&amp;security=none&amp;type=httpupgrade#%E2%9C%856@oneclickvpnkeys | 147ms
-vmess://3622fa34-2468-4335-be66-5befc20ddee0@91.99.72.205:285?alpn=h2,http/1.1&encryption=auto&host=scholar.google.com&mode=auto&path=/?ed=2560&security=tls&sni=asus-rogstrix.simproonline.biz.tr&type=xhttp#DE 🇩🇪 | @Raydikalx | F0F931 | 147ms
-vmess://533ae32c-5dda-11f1-a6eb-23a176880b5a@51.195.91.135:10000?encryption=auto&amp;path=%2Fvpnjantit&amp;security=none&amp;type=ws#5%20Asiatech%20@OpenSSTPVpn | 154ms
-vmess://a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0@129.154.61.196:800?encryption=auto&security=none&type=tcp#KR 🇰🇷 | @Raydikalx | 99C53D | 175ms
-vmess://8a3d03bc-9b35-43b4-d901-c8531f2bbc6d@8.222.172.146:54327?encryption=auto&amp;host=8.222.172.146&amp;path=%2Fpages&amp;security=none&amp;type=ws#%E2%9C%8593@oneclickvpnkeys | 180ms
-vmess://3622fa34-2468-4335-be66-5befc20ddee0@geforce-rtx.simproonline.biz.tr:285?alpn=h2%2Chttp%2F1.1&amp;encryption=auto&amp;host=scholar.google.com&amp;mode=auto&amp;path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed%3D2560&amp;security=tls&amp;sni=asus-rogstrix.simproonline.biz.tr&amp;type=xhttp#%E2%9C%8532@oneclickvpnkeys | 191ms
-vmess://aeb3c019-ae83-4677-af97-846baa787ad5@185.212.149.7:2053?encryption=auto&amp;headerType=http&amp;host=down-cdn.dingtalk.com&amp;path=%2F3x&amp;security=none&amp;type=tcp#%F0%9F%9F%A363@oneclickvpnkeys | 208ms
-vmess://ec3c8b97-f308-4fee-aa16-95e2c7595acd@185.212.149.7:52080?encryption=auto&amp;headerType=http&amp;path=%2F3x&amp;security=none&amp;type=tcp#%F0%9F%9F%A368@oneclickvpnkeys | 218ms
+vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@169.197.142.22:18000?encryption=auto&security=none&type=tcp#US 🇺🇸 | @Raydikalx | B22504 | 19ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@66.163.125.149:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%90%A6100@oneclickvpnkeys | 51ms
+vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@38.110.1.246:18000?encryption=auto&security=none&type=tcp#US 🇺🇸 | @Raydikalx | 3E754B | 51ms
+vmess://014f8bf6-9221-4f99-838f-4c16ca90334f@91.107.169.224:80?encryption=auto&amp;host=google.whatsapp.snapp.torob.basalam.dns-look.space.&amp;path=%2F&amp;security=none&amp;type=httpupgrade#%E2%9C%856@oneclickvpnkeys | 137ms
+vmess://a25cbf11-2908-4a1b-a3a8-9a571777dca3@57.129.132.223:80?encryption=auto&amp;path=%2Fvmess%2F&amp;security=none&amp;type=ws#%F0%9F%9A%B93@oneclickvpnkeys | 137ms
+vmess://53005ac8-eed1-4e32-8183-7152e099877a@170.239.86.176:40708?ed=2048&amp;eh=Sec-WebSocket-Protocol&amp;encryption=auto&amp;path=%2Farki&amp;security=none&amp;type=ws#%F0%9F%90%89100@oneclickvpnkeys | 138ms
+vmess://3622fa34-2468-4335-be66-5befc20ddee0@91.99.72.205:285?alpn=h2,http/1.1&encryption=auto&host=scholar.google.com&mode=auto&path=/?ed=2560&security=tls&sni=asus-rogstrix.simproonline.biz.tr&type=xhttp#DE 🇩🇪 | @Raydikalx | F0F931 | 141ms
+vmess://27848739-7e62-4138-9fd3-938a63964b6b@62.60.217.179:8889?encryption=auto&security=none&type=tcp#DE 🇩🇪 | @Raydikalx | 15DEBF | 145ms
+vmess://533ae32c-5dda-11f1-a6eb-23a176880b5a@51.195.91.135:10000?encryption=auto&amp;path=%2Fvpnjantit&amp;security=none&amp;type=ws#5%20Asiatech%20@OpenSSTPVpn | 145ms
+vmess://ec3c8b97-f308-4fee-aa16-95e2c7595acd@185.212.149.7:52080?encryption=auto&amp;headerType=http&amp;path=%2F3x&amp;security=none&amp;type=tcp#%F0%9F%9F%A368@oneclickvpnkeys | 160ms
+vmess://b99e21ea-def6-4645-ae5b-a304f906f32b@178.105.180.142:4443?encryption=auto&amp;security=none&amp;type=tcp#%F0%9F%9F%A333@oneclickvpnkeys | 169ms
+vmess://8a3d03bc-9b35-43b4-d901-c8531f2bbc6d@8.222.172.146:54327?encryption=auto&amp;host=8.222.172.146&amp;path=%2Fpages&amp;security=none&amp;type=ws#%E2%9C%8593@oneclickvpnkeys | 182ms
+vmess://3622fa34-2468-4335-be66-5befc20ddee0@geforce-rtx.simproonline.biz.tr:285?alpn=h2%2Chttp%2F1.1&amp;encryption=auto&amp;host=scholar.google.com&amp;mode=auto&amp;path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed%3D2560&amp;security=tls&amp;sni=asus-rogstrix.simproonline.biz.tr&amp;type=xhttp#%E2%9C%8532@oneclickvpnkeys | 187ms
+vmess://a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0@129.154.61.196:800?encryption=auto&security=none&type=tcp#KR 🇰🇷 | @Raydikalx | 99C53D | 203ms
+vmess://aeb3c019-ae83-4677-af97-846baa787ad5@185.212.149.7:2053?encryption=auto&amp;headerType=http&amp;host=down-cdn.dingtalk.com&amp;path=%2F3x&amp;security=none&amp;type=tcp#%F0%9F%9F%A363@oneclickvpnkeys | 206ms
