@@ -1,35 +1,33 @@
-hy2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#4Mohsen-e6b5778724 | 11ms
-hy2://rwVO2tnpoCt2wi77kOxpQdMa%2Fnr%2F3%2Fqy@64.83.0.161:443?insecure=1&sni=www.bing.com#4Jadi-85e83fbbd4 | 27ms
-hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1#4Mohsen-a1c78a4de2 | 41ms
-hy2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443/?insecure=1&sni=portal-702s5.tokmods.top&obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE#4FreeIran-08c2cffed4 | 50ms
-hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#4Kian-445c066c4a | 117ms
-hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#🇺🇸9@exclavevpn | 129ms
-hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#4Mohsen-30302633ac | 133ms
-hy2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?insecure=1&sni=de-reserv.alderfield.apruxdomain.xyz#4Nika-585ce4df10 | 138ms
-hy2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.180.202.251:443?insecure=1&sni=www.bing.com#KR 🇰🇷 | @Raydikalx | 970A02 | 143ms
-hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443?insecure=1&sni=cache.oneokser.com#GB 🇬🇧 | @Raydikalx | 4A316A | 145ms
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#4Jadi-0eb3b681c1 | 145ms
-hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?insecure=1&sni=proxy.oneokser.com#GB 🇬🇧 | @Raydikalx | D4681F | 145ms
-hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#hysteria2-2127040237 | 145ms
-hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?insecure=1&sni=us.oneokser.com#GB 🇬🇧 | @Raydikalx | 3E23CB | 145ms
-hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 149ms
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest#4FreeIran-4adff330da | 156ms
+hy2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#US 🇺🇸 | @Raydikalx | 137441 | 121ms
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 161ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#4Jadi-0eb3b681c1 | 167ms
 hy2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz#4Nika-1c77c80ba5 | 169ms
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#4Mohsen-268534c7c2 | 169ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?insecure=1&sni=se.alderfield.apruxdomain.xyz#4Jadi-f9861d411d | 170ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?insecure=1&sni=fi.alderfield.apruxdomain.xyz#4Jadi-b99da7df7b | 170ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@2.26.6.2:443?insecure=1&sni=pl.alderfield.apruxdomain.xyz#4Sarina-65e9fefe7d | 170ms
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#4Nika-e7ac8ffdae | 191ms
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#4Jadi-ef994c815f | 192ms
-hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=1&sni=app.streamru30.net#4Nika-3c3da9292e | 192ms
-hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@177.3.209.210:443?sni=se.alderfield.apruxdomain.xyz#SE 🇸🇪 | @Raydikalx | EA4D66 | 201ms
-hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz#4Sarina-22a8e9a483 | 202ms
-hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f#%f0%9f%87%b3%f0%9f%87%b1%20NL%205 | 202ms
-hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?insecure=1&sni=de-tg.fastlanehosting.ru#4Jadi-aa0e8117d8 | 208ms
-hy2://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?insecure=1&sni=ru-25-lz4j.new-wave-split.site#4Kian-15cda218f8 | 214ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?insecure=1&sni=ch.alderfield.apruxdomain.xyz#4Nika-20d937c3ab | 256ms
-hy2://bac7f01d-7f43-0001-aa89-754111cc6e94@217.168.247.60:443?sni=yeknstiaipdvsxiygx.fcloudservices.site#hysteria2-2130901457 | 258ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443#4Nika-b8a4459dc0 | 259ms
-hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?insecure=1&sni=fi-reserv.alderfield.apruxdomain.xyz#4FreeIran-89bb489c49 | 262ms
-hy2://rstnnl2705:56Uhk1CcaR5mCmGpaN0AsOAmRscZSIaM@musicclips.videolinks.ru:8443/?insecure=1&sni=musicclips.videolinks.ru&obfs=salamander&obfs-password=hH0l2Acqz3RtodoSCNCpNJqDSZtp4Qw#%F0%9F%94%8A58%40oneclickvpnkeys | 377ms
-hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#1679.%20%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%C2%B7%20hysteria2%20%C2%B7%201241ms%20%C2%B7%202%D1%87 | 656ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@2.26.6.2:443?insecure=1&sni=pl.alderfield.apruxdomain.xyz#4Sarina-65e9fefe7d | 169ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?insecure=1&sni=se.alderfield.apruxdomain.xyz#4Jadi-f9861d411d | 169ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#DE 🇩🇪 | @Raydikalx | F5CA7C | 171ms
+hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=docs.blog-forme.ru#4Nika-218384a1b1 | 179ms
+hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1#4Mohsen-a1c78a4de2 | 181ms
+hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#4Mohsen-30302633ac | 181ms
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#4Jadi-ef994c815f | 187ms
+hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?insecure=1&sni=us.oneokser.com#4Nika-5852eb3758 | 191ms
+hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?insecure=1&sni=proxy.oneokser.com#4Kian-54082d867b | 191ms
+hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#4Kian-14564ae869 | 192ms
+hy2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#4Mohsen-e6b5778724 | 192ms
+hy2://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?insecure=1&sni=ru-25-lz4j.new-wave-split.site#4Kian-15cda218f8 | 193ms
+hy2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?insecure=1&sni=de-reserv.alderfield.apruxdomain.xyz#4Nika-585ce4df10 | 194ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#4Nika-e7ac8ffdae | 203ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest#4FreeIran-4adff330da | 204ms
+hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443?insecure=1&sni=cache.oneokser.com#4Jadi-6909842148 | 208ms
+hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?insecure=1&sni=de-tg.fastlanehosting.ru#4Jadi-aa0e8117d8 | 215ms
+hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#4Mohsen-268534c7c2 | 216ms
+hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz#4Sarina-22a8e9a483 | 245ms
+hy2://9e6c4a8e-ce23-4616-90a7-d4ab442dad50@natures.mywire.org:443/?hop_interval=10&sni=natures.mywire.org#4Nika-90cd2abd76 | 250ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443#4Nika-b8a4459dc0 | 251ms
+hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@177.3.209.210:443?sni=se.alderfield.apruxdomain.xyz#hysteria2-2129346314 | 251ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?insecure=1&sni=ch.alderfield.apruxdomain.xyz#4Nika-20d937c3ab | 255ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?insecure=1&sni=fi-reserv.alderfield.apruxdomain.xyz#4FreeIran-89bb489c49 | 256ms
+hy2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?insecure=1&sni=fi.alderfield.apruxdomain.xyz#4Jadi-b99da7df7b | 256ms
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#4Kian-445c066c4a | 283ms
+hy2://rwVO2tnpoCt2wi77kOxpQdMa%2Fnr%2F3%2Fqy@64.83.0.161:443?insecure=1&sni=64.83.0.161#US 🇺🇸 | @Raydikalx | 341EBD | 283ms
+hy2://rstnnl2705:56Uhk1CcaR5mCmGpaN0AsOAmRscZSIaM@musicclips.videolinks.ru:8443/?insecure=1&sni=musicclips.videolinks.ru&obfs=salamander&obfs-password=hH0l2Acqz3RtodoSCNCpNJqDSZtp4Qw#%F0%9F%94%8A58%40oneclickvpnkeys | 457ms
+hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#2064.%20%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%C2%B7%20hysteria2%20%C2%B7%201294ms | 515ms
