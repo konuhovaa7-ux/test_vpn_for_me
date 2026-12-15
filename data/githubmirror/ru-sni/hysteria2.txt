@@ -1,9 +1,6 @@
-hysteria2://IhxAvkqJjKQvKDeV3VRlGOwd@starlink-fus10.6send.com:443?insecure=1&sni=www.cloudflare.com#%E7%BE%8E%E5%9B%BD_121403126 | 35ms
-hysteria2://IhxAvkqJjKQvKDeV3VRlGOwd@starlink-fus4.6send.com:443?insecure=1&sni=www.cloudflare.com#%E7%BE%8E%E5%9B%BD_121403127 | 48ms
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 52ms
-hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com&insecure=1#4Kian-3d9a4b92ed | 54ms
-hysteria2://GnVqzYNYGYRXNUq8fBOxGsv9pNBdYvKP@204.152.221.177:443?sni=www.bing.com&obfs=salamander&obfs-password=0Jy/BjMrgPxwRG9bx+YIyZz2hqUfE7Cf#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn | 68ms
-hysteria2://IhxAvkqJjKQvKDeV3VRlGOwd@starlink-fus2.6send.com:443?insecure=1&sni=www.cloudflare.com#%E7%BE%8E%E5%9B%BD_121403130 | 72ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20%E6%B3%95%E5%9B%BD%20017 | 125ms
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 163ms
-hysteria2://IhxAvkqJjKQvKDeV3VRlGOwd@starlink-fsg7.6send.com:443?insecure=1&sni=www.cloudflare.com#4Mohsen-97fde2111a | 252ms
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 9ms
+hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com&insecure=1#4Kian-3d9a4b92ed | 66ms
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?insecure=1&sni=bing.com#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF | 108ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF | 154ms
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF | 159ms
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 174ms

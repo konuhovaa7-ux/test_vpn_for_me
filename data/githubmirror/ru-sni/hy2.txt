@@ -1,1 +1,2 @@
-hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 1151ms
+hy2://244e33b84b50218452f1f181e7dc28ec@132.226.73.55:443?insecure=1&sni=www.bing.com#hysteria2-2164172071 | 55ms
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 236ms
