@@ -1,4 +1,7 @@
-hy2://8dOHZ13sx33R1%2FPQbhTK%2Fw%3D%3D@34.24.25.1:443?insecure=1&sni=bing.com#4Jadi-6ac195e3bc | 41ms
-hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bing.com#4Kian-9ffd2b98f6 | 54ms
-hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#4Mohsen-62ef81fd67 | 63ms
-hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 99ms
+hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#4Mohsen-62ef81fd67 | 41ms
+hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bing.com#4Kian-9ffd2b98f6 | 43ms
+hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#480.%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%C2%B7%20hysteria2%20%C2%B7%20178ms | 58ms
+hy2://8dOHZ13sx33R1%2FPQbhTK%2Fw%3D%3D@34.24.25.1:443?insecure=1&sni=bing.com#4Jadi-6ac195e3bc | 58ms
+hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=google.com#hysteria2-1871996650 | 138ms
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 200ms
+hy2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443/?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#1487.%20%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%C2%B7%20hysteria2%20%C2%B7%20627ms | 218ms
