@@ -1,1 +1,0 @@
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443/?sni=speedtest.tinkoff.ru&insecure=1#hysteria2-1854309256 | 145ms
