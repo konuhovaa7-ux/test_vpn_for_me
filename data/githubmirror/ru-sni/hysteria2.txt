@@ -1,7 +1,7 @@
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 36ms
-hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com&insecure=1#4Kian-3d9a4b92ed | 96ms
-hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=www.bing.com&insecure=1#hysteria2-2169040483 | 184ms
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 184ms
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%ACSG_6%7C534KB%2Fs%7CA001-260618%20%5Baea28355e6c2%5D | 196ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#119ms
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#118ms
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 6ms
+hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=www.bing.com&insecure=1#hysteria2-2169040483 | 44ms
+hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com&insecure=1#4Kian-3d9a4b92ed | 48ms
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%ACSG_6%7C534KB%2Fs%7CA001-260618%20%5Baea28355e6c2%5D | 161ms
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 195ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#150ms
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#170ms
