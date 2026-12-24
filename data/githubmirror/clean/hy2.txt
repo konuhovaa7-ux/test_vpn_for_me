@@ -1,17 +1,18 @@
-hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bing.com#4Kian-9ffd2b98f6 | 48ms
-hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#4Mohsen-62ef81fd67 | 62ms
-hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#4FreeIran-efef3f02dd | 78ms
-hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1#4Mohsen-a1c78a4de2 | 156ms
-hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 162ms
-hy2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#4Nika-136413af13 | 167ms
-hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=docs.blog-forme.ru#4Nika-218384a1b1 | 179ms
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#4Jadi-0eb3b681c1 | 179ms
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#4Jadi-ef994c815f | 182ms
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#4Mohsen-268534c7c2 | 183ms
-hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#4Kian-445c066c4a | 216ms
-hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#4Mohsen-30302633ac | 254ms
-hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=1&sni=app.streamru30.net#4Nika-3c3da9292e | 259ms
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#4Sarina-613ffe26c3 | 276ms
-hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#4Sarina-6fc952949a | 286ms
-hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#4Kian-ba123ee033 | 453ms
-hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#186ms
+hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#4Mohsen-62ef81fd67 | 60ms
+hy2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?insecure=1&sni=www.bing.com#4Kian-9ffd2b98f6 | 62ms
+hy2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#4Nika-136413af13 | 82ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#4Jadi-0eb3b681c1 | 94ms
+hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#4FreeIran-efef3f02dd | 101ms
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%A6%8475%40oneclickvpnkeys | 109ms
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#4Sarina-613ffe26c3 | 115ms
+hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#4Mohsen-268534c7c2 | 118ms
+hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=docs.blog-forme.ru#4Nika-218384a1b1 | 121ms
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#4Jadi-ef994c815f | 148ms
+hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1#4Mohsen-a1c78a4de2 | 158ms
+hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#4Mohsen-30302633ac | 169ms
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#4Kian-445c066c4a | 218ms
+hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#4Kian-14564ae869 | 275ms
+hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#4Sarina-6fc952949a | 392ms
+hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#4Kian-ba123ee033 | 757ms
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?insecure=1#4Mohsen-fc4694a5a4 | 6613ms
+hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#209ms
