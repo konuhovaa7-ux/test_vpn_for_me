@@ -1,1 +1,2 @@
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 96ms
+hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443/?sni=vk.com&insecure=1#hysteria2-1929113992 | 6ms
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 138ms
