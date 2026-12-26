@@ -1,8 +1,7 @@
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 32ms
-hysteria2://SPlFI%2BLNK5Mc5%2FuuxM7qsg%3D%3D@16.8.9.3:443/?sni=maps.google.com&insecure=1#hysteria2-2219622632 | 46ms
-hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com&insecure=1#4Kian-3d9a4b92ed | 88ms
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 107ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%94%92%B0%E2%80%8E%20%EF%BC%B3%EF%BC%A5%EF%BC%A7%EF%BC%A1%EF%BC%B2%EF%BC%AF | 122ms
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%E6%96%B0%E5%8A%A0%E5%9D%A1_122604311 | 197ms
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.251.208.165:443?insecure=1&sni=www.bing.com&pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#%F0%9F%87%B8%F0%9F%87%AC%20%E6%96%B0%E5%8A%A0%E5%9D%A1%20%7C%20SGP | 208ms
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 276ms
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 15ms
+hysteria2://SPlFI%2BLNK5Mc5%2FuuxM7qsg%3D%3D@16.8.9.3:443/?sni=maps.google.com&insecure=1#hysteria2-2219622632 | 89ms
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 130ms
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_4%7C123KB%2Fs%7CR002-260618%2001 | 170ms
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%E6%96%B0%E5%8A%A0%E5%9D%A1_122612312 | 178ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#146ms
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?insecure=1&sni=bing.com#130ms
